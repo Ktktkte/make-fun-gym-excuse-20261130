@@ -2,7 +2,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Resolve everything relative to this script file, never process.cwd().
+// Resolve everything relative to this script file, never the working directory.
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 
 const LINE =
